@@ -13,7 +13,7 @@ Projeto Integrador **“Inteligência de Dados no Vale do São Francisco”**
 ![Supabase](https://img.shields.io/badge/Produção-Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker_Compose-ready-2496ED?logo=docker&logoColor=white)
 
-[**Sistema publicado**](https://oasis-painel-lilac.vercel.app) ·
+[**Sistema publicado**](https://oasis-br.vercel.app) ·
 [API (backend e IA)](https://github.com/Antonio-avsp/oasis-api) ·
 [Painel (frontend)](https://github.com/Antonio-avsp/oasis-painel) ·
 [Modelo de dados completo](docs/modelo-de-dados.md)
